@@ -10,7 +10,7 @@ int main(){
     for(int i=0;i<n;i++){
         cin>>v[i];
         sum+=v[i];
-        mx=max(mx,v[i])
+        mx=max(mx,v[i]);
     }
     long long left=mx;
     long long right=sum;
